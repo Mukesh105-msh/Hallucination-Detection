@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# React
+frontend/node_modules/
+frontend/build/
+
+# Spring Boot
+backend/backend/target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets / env
+.env
+*.env

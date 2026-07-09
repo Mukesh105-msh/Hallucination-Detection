@@ -1,0 +1,12 @@
+com\project\backend\config\JwtUtil.class
+com\project\backend\config\SecurityConfig.class
+com\project\backend\BackendApplication.class
+com\project\backend\controller\AuthController.class
+com\project\backend\service\KnowledgeBase.class
+com\project\backend\controller\AuditController.class
+com\project\backend\controller\ChatController.class
+com\project\backend\repository\UserRepository.class
+com\project\backend\config\JwtFilter.class
+com\project\backend\repository\AuditLogRepository.class
+com\project\backend\model\User.class
+com\project\backend\model\AuditLog.class
